@@ -9,7 +9,7 @@ class ListUnsubscribeHeaderPlugin extends \RainLoop\Plugins\AbstractPlugin
 		NAME = 'List-Unsubscribe headers',
 		AUTHOR = 'Master3395',
 		URL = 'https://newstargeted.com/',
-		VERSION = '1.0',
+		VERSION = '1.0.1',
 		RELEASE = '2026-04-11',
 		REQUIRED = '2.0.0',
 		DESCRIPTION = 'Adds List-Unsubscribe and List-Unsubscribe-Post for bulk/mailing-list best practices.';
